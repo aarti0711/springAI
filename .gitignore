@@ -31,3 +31,13 @@ build/
 
 ### VS Code ###
 .vscode/
+
+### Local SSH keys and secrets - added to prevent accidental commits
+# Ignore private SSH keys and common secret file patterns
+b3BlbnNzaC1rZXkt*
+id_*
+*.pem
+*.key
+*.secret
+*.env
+# end added ignores
